@@ -1,333 +1,415 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <title>meshteq.ai – AI Analytics & Predictive Intelligence Platform</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="meshteq.ai is Meshteq's AI analytics and predictive intelligence platform for asset-intensive operations.">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MICC: industrial IoT monitoring platform | Meshteq</title>
+<meta name="description" content="MICC by Meshteq brings sensor data from your industrial sites into one place, sends alerts and uses AI to find unusual readings. See what is live and what is next.">
+<link rel="canonical" href="https://meshteq.ai/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="meshteq.ai">
+<meta property="og:url" content="https://meshteq.ai/">
+<meta property="og:title" content="MICC: industrial IoT monitoring platform | Meshteq">
+<meta property="og:description" content="MICC by Meshteq brings sensor data from your industrial sites into one place, sends alerts and uses AI to find unusual readings. See what is live and what is next.">
+<meta property="og:image" content="https://meshteq.ai/assets/og-micc.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MICC, industrial IoT monitoring platform, with the MICC dashboard">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MICC: industrial IoT monitoring platform | Meshteq">
+<meta name="twitter:description" content="MICC by Meshteq brings sensor data from your industrial sites into one place, sends alerts and uses AI to find unusual readings. See what is live and what is next.">
+<meta name="twitter:image" content="https://meshteq.ai/assets/og-micc.png">
+<meta name="twitter:image:alt" content="MICC, industrial IoT monitoring platform, with the MICC dashboard">
+<meta name="theme-color" content="#061329">
+<link rel="icon" href="favicon.ico" sizes="32x32 48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://meshteq.com/#organization",
+      "name": "Meshteq Sdn Bhd",
+      "url": "https://meshteq.com",
+      "logo": "https://meshteq.ai/assets/meshteq-logo.webp",
+      "email": "business@meshteq.com",
+      "telephone": "+60128500280",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "A/02/05/F, Centre Wing, The Place Cyberjaya, Jalan Teknokrat 1",
+        "postalCode": "63000",
+        "addressLocality": "Cyberjaya",
+        "addressRegion": "Selangor",
+        "addressCountry": "MY"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://meshteq.ai/#website",
+      "url": "https://meshteq.ai/",
+      "name": "meshteq.ai",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://meshteq.com/#organization" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://meshteq.ai/#webpage",
+      "url": "https://meshteq.ai/",
+      "name": "MICC: industrial IoT monitoring platform | Meshteq",
+      "description": "MICC by Meshteq brings sensor data from your industrial sites into one place, sends alerts and uses AI to find unusual readings. See what is live and what is next.",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://meshteq.ai/#website" },
+      "about": { "@id": "https://meshteq.ai/#micc" },
+      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://meshteq.ai/assets/micc-dashboard.webp" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://meshteq.ai/#micc",
+      "name": "MICC",
+      "alternateName": "Meshteq Integrated Command Center",
+      "url": "https://meshteq.ai/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "publisher": { "@id": "https://meshteq.com/#organization" },
+      "featureList": [
+        "Live dashboard",
+        "Limits and alerts",
+        "AI anomaly score",
+        "History and reports",
+        "Device and gateway status",
+        "Aiden, the AI assistant"
+      ]
+    }
+  ]
+}
+</script>
+<script src="app.js" defer></script>
+<script src="menu.js" defer></script>
 </head>
 <body>
-  <!-- Site Header -->
-  <header class="site-header">
-    <div class="container">
-      <a href="#top" class="brand">
-        <!-- If you have a logo file later, replace the span with <img src="assets/meshteq-logo.svg" class="logo" alt="Meshteq logo"> -->
-        <span class="logo-chip">M</span>
-        <span class="brand-text">
-          <span class="brand-name">Meshteq<span class="brand-dot">.</span>Ai</span>
-          <span class="brand-tagline">Analytics & Predictive Intelligence</span>
-        </span>
-      </a>
-      <nav class="nav">
-        <a href="#platform">Platform</a>
-        <a href="#use-cases">Use cases</a>
-        <a href="#packages">Packages</a>
-        <a href="#contact">Contact</a>
-        <a href="#login" class="nav-login">Client login</a>
-      </nav>
-    </div>
-  </header>
+<a class="skip" href="#top">Skip to content</a>
 
-  <main id="top">
-    <!-- Hero / Value Proposition -->
-    <section class="hero">
-      <div class="container grid two">
-        <div>
-          <h1>AI analytics for asset-intensive operations.</h1>
-          <p class="lead">
-            meshteq.ai is Meshteq’s data analytics and predictive intelligence platform – 
-            turning sensor, inspection, and maintenance data into actionable insights on 
-            reliability, risk, and unit operating cost.
-          </p>
-          <div class="cta-row">
-            <a href="#contact" class="btn primary">Request A pilot</a>
-            <a href="demo.html" class="btn ghost" target="_blank">View sample dashboard</a>
-          </div>
-          <ul class="hero-bullets">
-            <li>Predictive maintenance & early failure detection</li>
-            <li>Unscheduled deferment & downtime analytics</li>
-            <li>Leak, loss, and anomaly monitoring for utilities & O&amp;G</li>
-          </ul>
-        </div>
-        <div>
-          <!-- App-like metrics panel -->
-          <div class="metrics-panel" aria-label="Sample analytics overview">
-            <div class="metrics-header">
-              <span class="metrics-title">Operations snapshot</span>
-              <span class="metrics-env">Pilot · Facility A</span>
-            </div>
-            <div class="metrics-grid">
-              <div class="metric">
-                <span class="metric-label">Unscheduled deferment</span>
-                <span class="metric-value good">1.8%</span>
-                <span class="metric-sub">Target &lt; 2.0%</span>
-              </div>
-              <div class="metric">
-                <span class="metric-label">High-risk assets</span>
-                <span class="metric-value warn">7</span>
-                <span class="metric-sub">Require intervention &lt; 14 days</span>
-              </div>
-              <div class="metric">
-                <span class="metric-label">PM / CM cost ratio</span>
-                <span class="metric-value">63 / 37</span>
-                <span class="metric-sub">Last 12 months</span>
-              </div>
-              <div class="metric">
-                <span class="metric-label">Detected anomalies (30d)</span>
-                <span class="metric-value accent">42</span>
-                <span class="metric-sub">78% investigated</span>
-              </div>
-            </div>
-            <div class="metrics-footer">
-              <span class="pill">Predictive maintenance</span>
-              <span class="pill">Production deferment</span>
-              <span class="pill">Leak / loss analytics</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+<header class="band site-header on-deep">
+  <div class="in">
+    <a class="brand" href="#top"><img src="assets/icon.webp" alt="" width="34" height="36">meshteq.ai</a>
+    <nav class="site-nav" id="menu" aria-label="Main" popover>
+      <a href="#levels">Platform</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#flow">How it works</a>
+      <a href="#uses">Uses</a>
+      <a href="#questions">Questions</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-solid" href="https://micc.meshteq.ai">Log in to MICC</a>
+    <button type="button" class="menu-btn" popovertarget="menu">Menu</button>
+  </div>
+</header>
 
-    <!-- Platform Overview -->
-    <section id="platform" class="section">
-      <div class="container">
-        <h2>The meshteq.ai platform</h2>
-        <p class="section-intro">
-          A focused analytics layer that sits on top of your existing sensors, historians and 
-          maintenance systems – built for operators who manage real assets, not just dashboards.
-        </p>
-        <div class="cards three">
-          <article class="card">
-            <h3>Unified data model</h3>
-            <p>
-              Normalise data from sensors, historians, CMMS, inspections and manual logs into a 
-              single asset-centric view, using your existing asset hierarchy.
-            </p>
-            <ul class="bullets">
-              <li>Equipment &amp; system hierarchy</li>
-              <li>Events, work orders &amp; failures</li>
-              <li>Time-series signals &amp; alarms</li>
-            </ul>
-          </article>
-          <article class="card">
-            <h3>Predictive &amp; prescriptive analytics</h3>
-            <p>
-              Apply anomaly detection, reliability models and domain rules to prioritise where 
-              attention delivers the highest risk and cost impact.
-            </p>
-            <ul class="bullets">
-              <li>Early-warning anomaly scores</li>
-              <li>Bad actor &amp; repeat failure analysis</li>
-              <li>Risk-based prioritisation</li>
-            </ul>
-          </article>
-          <article class="card">
-            <h3>Operational decision support</h3>
-            <p>
-              Turn analytics into actions: track alerts, recommendations and executed work 
-              to close the loop between prediction and performance.
-            </p>
-            <ul class="bullets">
-              <li>Alert triage &amp; status tracking</li>
-              <li>Link to work orders &amp; actions</li>
-              <li>Value and impact reporting</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
+<main id="top" tabindex="-1">
 
-    <!-- Use Cases -->
-    <section id="use-cases" class="section alt">
-      <div class="container">
-        <h2>Designed for real operations</h2>
-        <p class="section-intro">
-          meshteq.ai focuses on a small number of high-value, high-clarity use cases to deliver 
-          measurable impact quickly.
-        </p>
-        <div class="cards three">
-          <article class="card">
-            <h3>Predictive maintenance</h3>
-            <p>
-              Monitor critical rotating equipment, pumps, compressors and utilities to detect 
-              abnormal conditions early and reduce unplanned failures.
-            </p>
-            <ul class="bullets">
-              <li>Condition-based triggers &amp; anomaly scores</li>
-              <li>Failure mode &amp; bad-actor analysis</li>
-              <li>MTBF and downtime performance tracking</li>
-            </ul>
-          </article>
-          <article class="card">
-            <h3>Production deferment analytics</h3>
-            <p>
-              Quantify and analyse unscheduled deferment, link to root causes and identify the 
-              interventions with the highest recovery potential.
-            </p>
-            <ul class="bullets">
-              <li>Deferment tagging by asset &amp; cause</li>
-              <li>Trend and benchmark vs. targets</li>
-              <li>Scenario and what-if views</li>
-            </ul>
-          </article>
-          <article class="card">
-            <h3>Leak &amp; loss monitoring</h3>
-            <p>
-              Combine IoT sensing with analytics to detect leaks and abnormal consumption in 
-              pipelines, facilities and utility networks.
-            </p>
-            <ul class="bullets">
-              <li>Zone and DMA-level monitoring</li>
-              <li>Threshold &amp; pattern-based detection</li>
-              <li>Integration with field inspections</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- How It Works -->
-    <section class="section">
-      <div class="container">
-        <h2>How meshteq.ai fits into your landscape</h2>
-        <div class="grid two how-grid">
-          <ol class="checklist">
-            <li><strong>Ingest.</strong> Connect to historians, CMMS exports, inspection logs or IoT gateways.</li>
-            <li><strong>Model.</strong> Apply anomaly detection, reliability and domain models to your assets.</li>
-            <li><strong>Act.</strong> Prioritise alerts, assign actions and link to work orders.</li>
-            <li><strong>Validate.</strong> Track impact on deferment, reliability and cost over time.</li>
-          </ol>
-          <div class="note">
-            <h3>Built and operated by Meshteq</h3>
-            <p>
-              meshteq.ai is developed and operated by <strong>Meshteq Sdn Bhd</strong>, the technology 
-              subsidiary of <strong>Cahaya Hornbill Sdn Bhd</strong>, with deep experience in O&amp;G 
-              operations, maintenance and digital projects.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Packages -->
-    <section id="packages" class="section alt">
-      <div class="container">
-        <h2>Pilot-friendly commercial packages</h2>
-        <p class="section-intro">
-          Start with a clearly defined pilot, then scale into managed analytics as value is proven.
-        </p>
-        <div class="cards three">
-          <article class="card">
-            <h3>Rapid diagnostic</h3>
-            <p class="package-duration">2–4 weeks · fixed scope</p>
-            <ul class="bullets">
-              <li>Data &amp; readiness assessment</li>
-              <li>KPI baseline &amp; bad actor analysis</li>
-              <li>Initial anomaly &amp; pattern review</li>
-              <li>Executive findings &amp; roadmap</li>
-            </ul>
-          </article>
-          <article class="card highlighted">
-            <h3>Predictive pilot</h3>
-            <p class="package-duration">8–12 weeks · 1–2 systems</p>
-            <ul class="bullets">
-              <li>Data pipeline for selected assets</li>
-              <li>Pilot models &amp; alerting workflow</li>
-              <li>Operations dashboard on meshteq.ai</li>
-              <li>Value &amp; impact report for scale-up</li>
-            </ul>
-          </article>
-          <article class="card">
-            <h3>Managed analytics</h3>
-            <p class="package-duration">Subscription · monthly</p>
-            <ul class="bullets">
-              <li>Ongoing monitoring &amp; model upkeep</li>
-              <li>Quarterly performance reviews</li>
-              <li>Enhancements &amp; new use cases</li>
-              <li>Optional on-premise / hybrid options</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="section">
-      <div class="container grid two">
-        <div>
-          <h2>Contact & pilot discussions</h2>
-          <p>
-            For pilots, partnerships or investment discussions related to meshteq.ai, 
-            please reach out via Meshteq’s business channel:
-          </p>
-          <ul class="contact">
-            <li><a href="mailto:business@meshteq.com">business@meshteq.com</a></li>
-            <li><a href="tel:+60128500280">+60 12 850 0280</a></li>
-          </ul>
-          <p class="parent-note">
-            meshteq.ai is a product of <strong>Meshteq Sdn Bhd</strong>, a technology subsidiary of 
-            <strong>Cahaya Hornbill Sdn Bhd</strong>.
-          </p>
-        </div>
-        <div>
-          <!-- Placeholder “form” look without backend dependency -->
-          <form class="contact-form" aria-label="Pilot enquiry form (email based)">
-            <label>
-              Your name
-              <input type="text" name="name" placeholder="Full name">
-            </label>
-            <label>
-              Company
-              <input type="text" name="company" placeholder="Organisation">
-            </label>
-            <label>
-              Work email
-              <input type="email" name="email" placeholder="name@company.com">
-            </label>
-            <label>
-              Message
-              <textarea name="message" rows="3" placeholder="Share a brief description of your assets, facility or pilot idea."></textarea>
-            </label>
-            <p class="form-note">
-              This is a visual placeholder. For now, please use 
-              <a href="mailto:business@meshteq.com">business@meshteq.com</a> to contact us directly.
-            </p>
-          </form>
-        </div>
-      </div>
-    </section>
-
-    <!-- Login Anchor -->
-    <section id="login" class="section alt">
-      <div class="container">
-        <h2>Client login</h2>
-        <p>
-          Secure client access to the meshteq.ai platform will be provided for live pilots and 
-          production deployments. If you are an existing client and require access, please contact 
-          your Meshteq focal point or email 
-          <a href="mailto:business@meshteq.com">business@meshteq.com</a>.
-        </p>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container footer-layout">
+<section class="band hero on-deep">
+  <div class="in">
+    <div class="hero-top">
+      <h1>One platform to watch, understand and predict your industrial sites</h1>
       <div>
-        <strong>meshteq.ai</strong> – an AI analytics platform by Meshteq Sdn Bhd.
-      </div>
-      <div class="footer-meta">
-        <span>© <span id="year"></span> Meshteq Sdn Bhd</span>
-        <span>All rights reserved</span>
+        <p>MICC, the Meshteq Integrated Command Center, is an industrial IoT platform that brings the data from your sensors into one place. Today it monitors your sites and finds what is not normal. We are building it to explain, predict and advise.</p>
+        <div class="cta">
+          <a class="btn btn-solid" href="#contact">Request a demo</a>
+          <a class="btn btn-line" href="#roadmap">See the roadmap</a>
+        </div>
       </div>
     </div>
-  </footer>
+    <div class="screen">
+      <img src="assets/micc-dashboard.webp" srcset="assets/micc-dashboard-900.webp 900w, assets/micc-dashboard.webp 1600w" sizes="(max-width: 640px) 140vw, (max-width: 1340px) 90vw, 1200px" width="1600" height="754" fetchpriority="high" alt="MICC dashboard with a site tree, live temperature and humidity, and a seven-day trend">
+    </div>
+  </div>
+</section>
 
-  <script>
-    // Set current year in footer
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+<section class="band" id="levels">
+  <div class="in">
+    <h2>From a sensor reading to a decision, in five steps</h2>
+    <p class="lead">Most systems stop at a chart and an alarm. Our goal is a platform that tells your team what is happening, why, what comes next and what to do. Choose a step to see what it adds.</p>
+    <div class="levels">
+      <ol class="steps">
+        <li class="step-item">
+          <button type="button" class="step" aria-pressed="false" disabled>
+            <span class="step-head"><span class="step-name">Monitor</span> <span class="tag tag-live">Live now</span></span>
+            <span class="step-what">See every site, asset and device in one place, with live readings and history.</span>
+          </button>
+          <p class="step-say">The room is at 4 °C. Every reading is stored and shown.</p>
+        </li>
+        <li class="step-item">
+          <button type="button" class="step" aria-pressed="true" disabled>
+            <span class="step-head"><span class="step-name">Detect</span> <span class="tag tag-live">Live now</span></span>
+            <span class="step-what">Get an alert when a limit is passed or the AI sees something unusual.</span>
+          </button>
+          <p class="step-say">12:50. The temperature is still under the limit, but the AI score says this is not normal for this room.</p>
+        </li>
+        <li class="step-item">
+          <button type="button" class="step" aria-pressed="false" disabled>
+            <span class="step-head"><span class="step-name">Explain</span> <span class="tag tag-build">Building now</span></span>
+            <span class="step-what">Read the cause in plain words, using several sensors together.</span>
+          </button>
+          <p class="step-say">The temperature started to rise 5 minutes after the door opened. The door is still open.</p>
+        </li>
+        <li class="step-item">
+          <button type="button" class="step" aria-pressed="false" disabled>
+            <span class="step-head"><span class="step-name">Predict</span> <span class="tag tag-plan">Planned</span></span>
+            <span class="step-what">Know early when a limit will be passed or equipment will need attention.</span>
+          </button>
+          <p class="step-say">If nothing changes, the room passes 8 °C at about 13:20.</p>
+        </li>
+        <li class="step-item">
+          <button type="button" class="step" aria-pressed="false" disabled>
+            <span class="step-head"><span class="step-name">Advise</span> <span class="tag tag-plan">Planned</span></span>
+            <span class="step-what">Get a clear next step, and let the platform learn from your answer.</span>
+          </button>
+          <p class="step-say">Close the door and check the seal. Was this helpful? Your answer teaches the system.</p>
+        </li>
+      </ol>
+      <div class="plot on-deep">
+        <svg id="chart" class="chart chart-wide" viewBox="0 0 670 330" role="img" aria-label="Cold room temperature over four hours" aria-describedby="say" data-hours="10:00 11:00 12:00 13:00 14:00" data-limit="Limit 8 °C" data-door="Door opened" data-normal="Normal for this room" data-now="Now" data-unusual="Unusual" data-eta="About 13:20" data-action="Close the door">
+          <path class="grid" d="M34 300H660"></path>
+          <text class="axis" x="26" y="305" text-anchor="end">2</text>
+          <path class="grid" d="M34 229H660"></path>
+          <text class="axis" x="26" y="234" text-anchor="end">4</text>
+          <path class="grid" d="M34 158H660"></path>
+          <text class="axis" x="26" y="163" text-anchor="end">6</text>
+          <path class="grid" d="M34 87H660"></path>
+          <text class="axis" x="26" y="92" text-anchor="end">8</text>
+          <path class="grid" d="M34 16H660"></path>
+          <text class="axis" x="26" y="21" text-anchor="end">10</text>
+          <text class="axis" x="34" y="323" text-anchor="start">10:00</text>
+          <text class="axis" x="190.5" y="323" text-anchor="middle">11:00</text>
+          <text class="axis" x="347" y="323" text-anchor="middle">12:00</text>
+          <text class="axis" x="503.5" y="323" text-anchor="middle">13:00</text>
+          <text class="axis" x="660" y="323" text-anchor="end">14:00</text>
+          <path class="limit" d="M34 87H660"></path>
+          <text class="limit-text" x="40" y="79" text-anchor="start">Limit 8 °C</text>
+          <path class="normal" d="M34 207.7H660V250.3H34Z"></path>
+          <text class="normal-text" x="40" y="278.7" text-anchor="start">Normal for this room</text>
+          <path class="trace" d="M34 229L39.2 224.2L44.4 220.6L49.6 218.9L54.9 219L60.1 220.5L65.3 222.2L70.5 223.2L75.7 223.1L81 221.9L86.2 220.4L91.4 219.5L96.6 220.2L101.8 222.8L107 227.1L112.3 232L117.5 236.3L122.7 239.2L127.9 240L133.1 239.1L138.3 237.2L143.6 235.4L148.8 234.5L154 234.9L159.2 236.1L164.4 237.4L169.6 237.5L174.8 236L180.1 232.6L185.3 228L190.5 223.2L195.7 219.5L200.9 217.5L206.2 217.6L211.4 219.3L216.6 221.5L221.8 223.2L227 223.8L232.2 223.2L237.4 222L242.7 221.3L247.9 221.8L253.1 224.2L258.3 228.1L263.5 232.9L268.8 237.3L274 240.3L279.2 241.3L284.4 240.3L289.6 238L294.8 235.7L300.1 234.1L305.3 233.8L310.5 234.5L315.7 235.5L320.9 235.8L326.1 234.5L331.4 231.4L336.6 227L341.8 222.3L347 218.5L352.2 216.4L357.4 216.5L362.6 226.4L367.9 224.9L373.1 222.7L378.3 219.3L383.5 214.4L388.7 208.6L393.9 202.6L399.2 197.3L404.4 193.4L409.6 190.8L414.8 189.2L420 187.5L425.3 185.1L430.5 181.3L435.7 176.1L440.9 170.1L446.1 164.3L451.3 159.3L456.6 155.8L461.8 153.5L467 151.9L472.2 150.2L477.4 147.4"></path>
+          <path class="unusual" d="M399.2 197.3L404.4 193.4L409.6 190.8L414.8 189.2L420 187.5L425.3 185.1L430.5 181.3L435.7 176.1L440.9 170.1L446.1 164.3L451.3 159.3L456.6 155.8L461.8 153.5L467 151.9L472.2 150.2L477.4 147.4"></path>
+          <circle class="unusual-dot" cx="477.4" cy="147.4" r="8"></circle>
+          <text class="unusual-text" x="493.1" y="165.4" text-anchor="start">Unusual</text>
+        </svg>
+        <svg class="chart chart-narrow" viewBox="0 0 327 260" role="img" aria-label="Cold room temperature over four hours" aria-describedby="say">
+          <path class="grid" d="M34 230H317"></path>
+          <text class="axis" x="26" y="235" text-anchor="end">2</text>
+          <path class="grid" d="M34 176.5H317"></path>
+          <text class="axis" x="26" y="181.5" text-anchor="end">4</text>
+          <path class="grid" d="M34 123H317"></path>
+          <text class="axis" x="26" y="128" text-anchor="end">6</text>
+          <path class="grid" d="M34 69.5H317"></path>
+          <text class="axis" x="26" y="74.5" text-anchor="end">8</text>
+          <path class="grid" d="M34 16H317"></path>
+          <text class="axis" x="26" y="21" text-anchor="end">10</text>
+          <text class="axis" x="34" y="253" text-anchor="start">10:00</text>
+          <text class="axis" x="175.5" y="253" text-anchor="middle">12:00</text>
+          <text class="axis" x="317" y="253" text-anchor="end">14:00</text>
+          <path class="limit" d="M34 69.5H317"></path>
+          <text class="limit-text" x="40" y="61.5" text-anchor="start">Limit 8 °C</text>
+          <path class="normal" d="M34 160.4H317V192.6H34Z"></path>
+          <text class="normal-text" x="40" y="213.9" text-anchor="start">Normal for this room</text>
+          <path class="trace" d="M34 176.5L36.4 172.9L38.7 170.2L41.1 168.9L43.4 169L45.8 170.1L48.1 171.4L50.5 172.2L52.9 172.1L55.2 171.2L57.6 170L59.9 169.4L62.3 169.9L64.7 171.9L67 175L69.4 178.7L71.7 182L74.1 184.2L76.5 184.8L78.8 184.1L81.2 182.7L83.5 181.3L85.9 180.7L88.2 181L90.6 181.9L93 182.8L95.3 182.9L97.7 181.8L100 179.2L102.4 175.7L104.8 172.1L107.1 169.3L109.5 167.9L111.8 167.9L114.2 169.2L116.5 170.8L118.9 172.1L121.3 172.6L123.6 172.1L126 171.3L128.3 170.7L130.7 171.1L133.1 172.9L135.4 175.8L137.8 179.5L140.1 182.8L142.5 185L144.8 185.7L147.2 185L149.6 183.3L151.9 181.5L154.3 180.4L156.6 180.1L159 180.7L161.3 181.4L163.7 181.6L166.1 180.6L168.4 178.3L170.8 175L173.1 171.5L175.5 168.6L177.9 167L180.2 167.1L182.6 174.6L184.9 173.4L187.3 171.7L189.7 169.2L192 165.5L194.4 161.1L196.7 156.6L199.1 152.6L201.4 149.7L203.8 147.7L206.2 146.5L208.5 145.3L210.9 143.4L213.2 140.5L215.6 136.6L217.9 132.1L220.3 127.7L222.7 124L225 121.3L227.4 119.6L229.7 118.4L232.1 117.1L234.5 115"></path>
+          <path class="unusual" d="M199.1 152.6L201.4 149.7L203.8 147.7L206.2 146.5L208.5 145.3L210.9 143.4L213.2 140.5L215.6 136.6L217.9 132.1L220.3 127.7L222.7 124L225 121.3L227.4 119.6L229.7 118.4L232.1 117.1L234.5 115"></path>
+          <circle class="unusual-dot" cx="234.5" cy="115" r="8"></circle>
+          <text class="unusual-text" x="241.5" y="133" text-anchor="start">Unusual</text>
+        </svg>
+        <p class="say" id="say" aria-live="polite">12:50. The temperature is still under the limit, but the AI score says this is not normal for this room.</p>
+        <p class="note">Example: a cold room with a limit of 8 °C. Invented data.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band road" id="roadmap">
+  <div class="in">
+    <h2>What works today, and where MICC is going</h2>
+    <p class="lead">We show the full plan openly, so you know what you can use now and what is still to come.</p>
+    <div class="cols">
+      <div class="col">
+        <h3 class="tag tag-live">Live now</h3>
+        <p>You can use these now.</p>
+        <ul>
+          <li><h4>Live dashboard</h4><p>Sites, assets and devices in one tree, with status colours.</p></li>
+          <li><h4>Limits and alerts</h4><p>Warning and critical levels for each reading.</p></li>
+          <li><h4>AI anomaly score</h4><p>PrimeModel.ai learns what is normal for a sensor and scores new readings.</p></li>
+          <li><h4>History and reports</h4><p>Trends, tables, CSV export and printed reports.</p></li>
+          <li><h4>Device and gateway status</h4><p>Location, battery, signal and last contact.</p></li>
+          <li><h4>Aiden, the AI assistant</h4><p>Ask about your sites in your own words.</p></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3 class="tag tag-build">Building now</h3>
+        <p>In design, in work or in testing with our team.</p>
+        <ul>
+          <li><h4>Our own sensor network server</h4><p>Less dependence on outside network providers.</p></li>
+          <li><h4>Wi-Fi sensors</h4><p>For labs and rooms where long-range radio is not needed.</p></li>
+          <li><h4>Phone app</h4><p>Site status and alerts in your pocket.</p></li>
+          <li><h4>Multi-sensor correlation</h4><p>Finds readings that change together, to point to the cause.</p></li>
+          <li><h4>Alerts in plain words</h4><p>A language AI that explains what the numbers mean.</p></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3 class="tag tag-plan">Planned</h3>
+        <p>The full intent of the platform.</p>
+        <ul>
+          <li><h4>Forecasts</h4><p>When a value will pass its limit, and early signs of wear.</p></li>
+          <li><h4>Advice by failure type</h4><p>Likely failure and recommended action for each asset.</p></li>
+          <li><h4>Learning from your team</h4><p>Your answers to alerts improve the models.</p></li>
+          <li><h4>Reports written by AI</h4><p>Regular site summaries, ready to share.</p></li>
+          <li><h4>Links to your systems</h4><p>SCADA, historians and maintenance software.</p></li>
+          <li><h4>Private installation</h4><p>MICC on your own server, for sites that need it.</p></li>
+        </ul>
+      </div>
+    </div>
+    <p class="note note-after">The order of planned items can change with what our clients need.</p>
+  </div>
+</section>
+
+<section class="band" id="flow">
+  <div class="in">
+    <h2>How the data reaches you</h2>
+    <ol class="flow">
+      <li>
+        <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect class="tint-1" x="17" y="20" width="30" height="34" rx="5"/><circle class="tint-0" cx="32" cy="35" r="6"/><path d="M26 47h12M24 12a12 12 0 0 1 16 0"/></svg>
+        <h3>Sensors</h3>
+        <p>Temperature, humidity, level, leak, gas and more, on your assets.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect class="tint-2" x="12" y="36" width="40" height="16" rx="4"/><path d="M20 36V16M44 36V16M20 44h2M28 44h2M27 22a8 8 0 0 1 10 0"/></svg>
+        <h3>Gateway</h3>
+        <p>Collects readings by long-range radio (LoRaWAN), without cabling every sensor.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path class="tint-3" d="M20 48a10 10 0 0 1-1-20 14 14 0 0 1 27 2 9 9 0 0 1-1 18z"/><path d="M26 39l5 5 8-9"/></svg>
+        <h3>Secure network</h3>
+        <p>Checks each device and passes its data on.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect class="tint-4" x="9" y="14" width="46" height="31" rx="4"/><path d="M15 36l8-8 7 5 9-11 9 7M24 53h16M32 45v8"/></svg>
+        <h3>MICC and PrimeModel.ai</h3>
+        <p>MICC stores and shows the data. PrimeModel.ai scores how unusual it is.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle class="tint-5" cx="32" cy="22" r="9"/><path class="tint-5" d="M14 53a18 18 0 0 1 36 0z"/></svg>
+        <h3>Your team</h3>
+        <p>Sees the alert, checks the asset and acts.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="band uses on-deep" id="uses">
+  <div class="in">
+    <h2>Where it helps</h2>
+    <p class="lead">One platform for different sites. You start with the sensors you need and add more later.</p>
+    <ul>
+      <li><h3>Labs, stores and cold rooms</h3> <span class="tag tag-live">Ready to pilot</span><p>Temperature and humidity, all day, with a history for your audits.</p></li>
+      <li><h3>Water and leaks</h3> <span class="tag tag-live">Ready to pilot</span><p>Tank level, leak sensors and unusual use in buildings and networks.</p></li>
+      <li><h3>Gas safety</h3> <span class="tag tag-live">Ready to pilot</span><p>Gas levels at stations and plant areas, with early alerts.</p></li>
+      <li><h3>Campus and buildings</h3> <span class="tag tag-live">Ready to pilot</span><p>Many sites and many sensor types on one screen.</p></li>
+      <li><h3>Equipment health</h3> <span class="tag tag-plan">Planned</span><p>Pumps, motors and compressors: early signs of failure.</p></li>
+      <li><h3>Environment and ESG</h3> <span class="tag tag-plan">Planned</span><p>Continuous environmental data for ESG reporting.</p></li>
+      <li><h3>Pipelines and corrosion</h3> <span class="tag tag-plan">Planned</span><p>Risk trends for pipelines and static equipment.</p></li>
+      <li><h3>Slopes and landslides</h3> <span class="tag tag-plan">Planned</span><p>Ground movement, tilt and rain on hillsides.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="data">
+  <div class="in two">
+    <div>
+      <h2>Your data stays yours</h2>
+      <dl>
+        <dt>Separate by company</dt>
+        <dd>Each client sees only its own sites, devices and alerts.</dd>
+        <dt>Access by role</dt>
+        <dd>You decide who can view and who can manage.</dd>
+        <dt>Protected sign-in</dt>
+        <dd>Encrypted connection, a human check and a lock after repeated wrong passwords.</dd>
+      </dl>
+    </div>
+    <div>
+      <h2>Part of the Meshteq family</h2>
+      <dl>
+        <dt>PrimeModel.ai</dt>
+        <dd>The AI engine that scores the data in MICC.</dd>
+        <dt><a href="https://www.primetune.ai">PrimeTune.ai</a></dt>
+        <dd>Calibration records and certificates for your instruments.</dd>
+        <dt><a href="https://meshteq.com">meshteq.com</a></dt>
+        <dd>Our company, services, partners and packages.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="band faq" id="questions">
+  <div class="in">
+    <h2>Common questions</h2>
+    <div class="faq-list">
+      <details open>
+        <summary><h3>What is MICC?</h3></summary>
+        <p>MICC, the Meshteq Integrated Command Center, is an industrial IoT platform made by Meshteq Sdn Bhd, a technology company in Malaysia. It collects readings from sensors at your sites, shows them live, raises alerts and uses AI to find unusual readings.</p>
+      </details>
+      <details>
+        <summary><h3>Which sensors can I use?</h3></summary>
+        <p>Today MICC works with LoRaWAN sensors, for example for temperature, humidity, level, leaks and gas. Wi-Fi sensors are in testing. Tell us the make and model you have and we will check it.</p>
+      </details>
+      <details>
+        <summary><h3>What does the AI do today?</h3></summary>
+        <p>It learns what is normal for a sensor and gives new readings a score. A high score means the reading is unusual, even when no limit is passed. Explaining, predicting and advising are on our roadmap and are not live yet.</p>
+      </details>
+      <details>
+        <summary><h3>Can I start small?</h3></summary>
+        <p>Yes. A pilot can start at one site with a few sensors, and grow when it proves useful.</p>
+      </details>
+      <details>
+        <summary><h3>Can MICC connect to our SCADA or run on our own server?</h3></summary>
+        <p>Both are planned. Tell us what you use, so we can plan it with you.</p>
+      </details>
+      <details>
+        <summary><h3>Who can see our data?</h3></summary>
+        <p>Only the people you give access to, and the Meshteq team that runs the platform. Each company sees only its own sites.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="band end on-blue" id="contact">
+  <div class="in">
+    <div>
+      <h2>See MICC with your own use in mind</h2>
+      <p>Tell us what you want to monitor and where. We will show you what works today and what we would build with you.</p>
+      <div class="cta"><a class="btn btn-light" href="mailto:business@meshteq.com?subject=MICC%20demo%20request">Request a demo</a></div>
+    </div>
+    <div>
+      <ul>
+        <li><a href="mailto:business@meshteq.com">business@meshteq.com</a></li>
+        <li><a href="tel:+60128500280">+60 12 850 0280</a></li>
+        <li><a href="https://meshteq.com/pricing.html">See packages on meshteq.com</a></li>
+      </ul>
+      <address>Meshteq Sdn Bhd<br>A/02/05/F, Centre Wing, The Place Cyberjaya<br>Jalan Teknokrat 1, 63000 Cyberjaya<br>Selangor, Malaysia</address>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="band site-footer on-deep">
+  <div class="in">
+    <span>© 2026 Meshteq Sdn Bhd. A technology subsidiary under Cahaya Hornbill Sdn Bhd.</span>
+    <a href="https://meshteq.com/trust.html">Trust and security</a>
+    <a href="https://micc.meshteq.ai">Log in to MICC</a>
+  </div>
+</footer>
 </body>
 </html>
