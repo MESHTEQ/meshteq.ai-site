@@ -1,5 +1,10 @@
 /* meshteq.ai - the one stylesheet. Colours, type and sizes come from the tokens in :root. */
 
+/* Arial, set to the width and height of DM Sans, so nothing moves when DM Sans arrives. */
+@font-face { font-family: "DM Sans Fallback"; font-weight: 400 500; src: local("Arial"), local("Roboto"); size-adjust: 105%; ascent-override: 94.5%; descent-override: 29.5%; line-gap-override: 0%; }
+@font-face { font-family: "DM Sans Fallback"; font-weight: 600; src: local("Arial Bold"), local("Roboto Bold"); size-adjust: 99.5%; ascent-override: 99.7%; descent-override: 31.2%; line-gap-override: 0%; }
+@font-face { font-family: "DM Sans Fallback"; font-weight: 700; src: local("Arial Bold"), local("Roboto Bold"); size-adjust: 95.5%; ascent-override: 103.9%; descent-override: 32.5%; line-gap-override: 0%; }
+
 :root {
   color-scheme: light;
 
@@ -47,7 +52,7 @@
   --tint-5: #dfe9ff;
 
   /* Type */
-  --font: "DM Sans", system-ui, sans-serif;
+  --font: "DM Sans", "DM Sans Fallback", system-ui, sans-serif;
   --fs-note: 14px;
   --fs-small: 15px;
   --fs-item: 15.5px;
@@ -137,6 +142,7 @@ main:focus { outline: none; }
 /* Five steps and chart */
 .levels { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 40px; margin-top: 40px; align-items: start; }
 .step-item { border-top: 1px solid var(--line); }
+.step-item:has(> .step[aria-pressed="true"]) { border-top-color: transparent; }
 .step { display: block; width: 100%; text-align: left; font: inherit; color: inherit; background: none; border: 0; padding: 15px 14px; cursor: pointer; }
 .step:disabled { cursor: default; color: inherit; }
 .step-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
@@ -238,12 +244,10 @@ main:focus { outline: none; }
 .short p { color: var(--on-deep); font-size: var(--fs-lead); margin-top: 16px; }
 
 @media (max-width: 940px) {
-  .site-header .in { gap: 12px; }
-  .menu-btn { display: inline-flex; align-items: center; }
-  .site-nav:popover-open { display: flex; }
-  .site-nav:not(:popover-open) { display: none; }
-  .site-nav[popover] { position: fixed; inset: calc(var(--header-h) + env(safe-area-inset-top, 0px)) 0 auto 0; margin: 0; width: auto; height: auto; max-height: calc(100vh - var(--header-h)); overflow: auto; flex-direction: column; gap: 0; border: 0; border-top: 1px solid var(--deep-line); border-bottom: 1px solid var(--deep-line); background: var(--deep); color: var(--white); padding: 6px max(5vw, 16px) 14px; font-size: var(--fs-base); }
-  .site-nav a { padding-block: 12px; }
+  /* Browsers without popover: all links stay visible in the header, under the logo. */
+  .site-header { position: static; }
+  .site-header .in { gap: 12px; flex-wrap: wrap; }
+  .site-nav { order: 1; flex: 1 0 100%; flex-wrap: wrap; gap: 0 20px; }
   .hero-top, .levels, .two, .end .in { grid-template-columns: minmax(0, 1fr); }
   .cols { grid-template-columns: minmax(0, 1fr); }
   .plot { order: -1; position: static; }
@@ -252,6 +256,19 @@ main:focus { outline: none; }
   .flow svg { grid-row: 1 / 3; }
   .flow h3 { margin-top: 6px; }
   .flow li:not(:last-child)::before { left: 31px; right: auto; width: 2px; height: calc(100% + 22px); top: 30px; background: linear-gradient(var(--teal), var(--blue)); }
+}
+
+/* Phone menu, in browsers with popover: a Menu button opens the links. */
+@supports selector(:popover-open) {
+  @media (max-width: 940px) {
+    .site-header { position: sticky; }
+    .site-header .in { flex-wrap: nowrap; }
+    .menu-btn { display: inline-flex; align-items: center; }
+    .site-nav:popover-open { display: flex; }
+    .site-nav:not(:popover-open) { display: none; }
+    .site-nav[popover] { position: fixed; inset: calc(var(--header-h) + env(safe-area-inset-top, 0px)) 0 auto 0; margin: 0; width: auto; height: auto; max-height: calc(100vh - var(--header-h)); overflow: auto; flex-direction: column; gap: 0; border: 0; border-top: 1px solid var(--deep-line); border-bottom: 1px solid var(--deep-line); background: var(--deep); color: var(--white); padding: 6px max(5vw, 16px) 14px; font-size: var(--fs-base); }
+    .site-nav a { padding-block: 12px; }
+  }
 }
 
 @media (max-width: 640px) {
